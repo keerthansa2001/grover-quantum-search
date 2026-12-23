@@ -1,0 +1,5 @@
+{
+  "two_qubit": {"target": "10", "backend": "AerSimulator", "iterations": 1, "counts": {"10": 1000}},
+  "three_qubit": {"target": "101", "backend": "ibm_kingston", "iterations": 2, "counts": {"101": 797, "100": 37, "111": 32, "000": 26, "001": 40, "110": 19, "011": 20, "010": 29}},
+  "provided_sat_oracle": {"target": "101", "backend": "ibm_fez", "iterations": 1, "counts": {"101": 667, "110": 43, "000": 40, "011": 44, "111": 60, "100": 47, "010": 37, "001": 62}}
+}
